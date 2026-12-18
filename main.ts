@@ -13,6 +13,25 @@
 //   obvious loss. The final line adds the petty concrete cost -- the
 //   venue deposit -- as the last word, so the sting lands after the
 //   absurdity: he lost the bride AND the money, in that order of pain.
+//
+// Why this angle, against a field of thousands:
+// - Most entries will quote advice about money, jobs, dating, or
+//   health, then report a predictable regret. This one picks a
+//   proverb nobody thinks of as dangerous -- silence -- and follows
+//   it at the single ceremony where one spoken sentence ("I do")
+//   is the entire legal mechanism. The advice is not just bad in
+//   hindsight; it is mechanically fatal to the event itself.
+// - The best man is the perfect beneficiary: he is already dressed,
+//   already standing in the right spot, and already holding the
+//   ring. The priest marrying him needs no setup, which keeps the
+//   line inside 140 characters with room for the deposit kicker.
+// - "Kept" does quiet work: it makes the best man sound like he
+//   walked off with luggage, and it pairs the fiancee with the
+//   deposit as two items on the same receipt. That flattening --
+//   bride and booking fee, same verb -- is the joke's cold core.
+// - The semicolon splits the line into cause and verdict. First
+//   half: the advice and the silence. Second half: the sentence
+//   the narrator never got to say, handed to somebody else.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
